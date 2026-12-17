@@ -95,6 +95,36 @@ blockquote { margin: 14px 0 0; color: #c3ccda; font-size: 13px; }
 .role-grid div { padding-top: 14px; border-top: 1px solid var(--line); }
 .role-grid b { display: block; margin-bottom: 5px; font: 10px var(--mono); color: var(--muted); letter-spacing: .1em; text-transform: uppercase; }
 .role-grid span { font-size: 12px; }
+.score-summary { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 14px; margin: 0 0 34px; }
+.score-card { min-width: 0; padding: 21px 23px; border: 1px solid var(--line); background: var(--panel); }
+.score-card .meta-label { display: block; margin-bottom: 8px; color: var(--muted); }
+.score-card strong { display: block; color: var(--text); font-size: clamp(30px, 4vw, 42px); line-height: 1.15; letter-spacing: -.06em; }
+.score-card strong span { color: var(--muted); font-size: .55em; letter-spacing: 0; }
+.score-card p { margin: 7px 0 0; color: var(--muted); font-size: 12px; }
+.score-overall { border-color: rgba(168,85,247,.38); background: linear-gradient(135deg, rgba(168,85,247,.12), var(--panel) 70%); }
+.score-overall strong { color: var(--lime); }
+.score-attention strong { color: #f0b765; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); }
+.results-table { width: 100%; min-width: 680px; border-collapse: collapse; background: var(--panel); font-size: 12px; }
+.results-table th, .results-table td { padding: 11px 14px; border-bottom: 1px solid var(--line); text-align: left; }
+.results-table th { background: var(--panel-2); color: var(--muted); font: 10px var(--mono); letter-spacing: .06em; text-transform: uppercase; }
+.results-table th:first-child, .results-table td:first-child { width: 70px; color: var(--muted); font-family: var(--mono); }
+.results-table th:nth-child(3), .results-table td:nth-child(3) { width: 75px; text-align: center; }
+.results-table th:last-child, .results-table td:last-child { width: 150px; }
+.results-table tbody tr:last-child td { border-bottom: 0; }
+.results-table tbody tr:hover { background: rgba(255,255,255,.035); }
+.results-table tr.needs-attention { background: rgba(240,183,101,.07); }
+.status-pass, .status-review { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 10px; white-space: nowrap; }
+.status-pass { color: #a7e8d1; background: rgba(67,160,121,.14); }
+.status-review { color: #f0c27f; background: rgba(197,136,51,.15); }
+.priority-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.priority-card { padding: 23px; border: 1px solid rgba(240,183,101,.2); background: linear-gradient(135deg, rgba(197,136,51,.08), var(--panel)); }
+.priority-card .kicker { color: #f0c27f; }
+.priority-card p { margin: 0; color: var(--muted); font-size: 13px; }
+.report-card { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 25px; border: 1px solid var(--line); background: var(--panel); }
+.report-card h3 { margin: 8px 0 5px; }
+.report-card p { margin: 0; color: var(--muted); font-size: 12px; }
+.report-actions { display: flex; flex-wrap: wrap; gap: 9px; }
 .media-heading { display: flex; justify-content: space-between; align-items: end; gap: 18px; margin: 38px 0 16px; }
 .media-heading h3 { margin: 0; }
 .media-heading p { margin: 3px 0 0; color: var(--muted); font-size: 12px; }
@@ -144,8 +174,13 @@ footer { display: flex; justify-content: space-between; gap: 20px; padding: 24px
   .content-section { padding-bottom: 76px; }
   .overview { grid-template-columns: 1fr; }
   .overview > div { min-height: auto; padding: 20px; }
-  .two-column, .solution, .role-grid, .conclusion-grid { grid-template-columns: 1fr; }
+  .two-column, .solution, .role-grid, .conclusion-grid, .priority-grid { grid-template-columns: 1fr; }
   .solution { gap: 12px; }
+  .score-summary { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .score-overall { grid-column: 1 / -1; }
+  .report-card { align-items: start; flex-direction: column; padding: 20px; }
+  .report-actions { width: 100%; }
+  .report-actions .button { flex: 1; }
   .media-grid, .media-grid.two { grid-template-columns: 1fr 1fr; gap: 9px; }
   .media-card, .media-grid.two .media-card { min-height: 0; }
   .media-heading { align-items: start; }

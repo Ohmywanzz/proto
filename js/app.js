@@ -97,8 +97,10 @@ document.querySelectorAll('[data-add]').forEach((button) => {
   });
 });
 
-const sections = document.querySelectorAll('.content-section[id]');
 const sectionLinks = document.querySelectorAll('.section-bar a');
+const sections = [...sectionLinks]
+  .map((link) => document.querySelector(link.hash))
+  .filter(Boolean);
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (!entry.isIntersecting) return;

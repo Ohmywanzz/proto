@@ -1,4 +1,4 @@
-# Portfolio Case Study
+# Usability Testing Case Study — SMK Al Falah Bandung
 
 Static case study portfolio project. No package installation or build step is required.
 
@@ -9,6 +9,7 @@ Static case study portfolio project. No package installation or build step is re
 - `js/app.js` handles image/video previews, section navigation, and the text used by newly added media slots.
 - `assets/images/` is for permanent project images.
 - `assets/videos/` is for permanent project videos.
+- `assets/reports/` contains the source usability-testing report linked from the case study.
 
 ## Run
 
@@ -27,3 +28,5 @@ For media that should remain part of the project, place the files in `assets/ima
 ```html
 <video controls src="./assets/videos/design-process.mp4"></video>
 ```
+
+The usability-testing documentation folder is linked from the page. Its large interview videos remain on Google Drive rather than being copied into this repository.

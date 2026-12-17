@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030014">
-  <title>Case Study — Portfolio</title>
+  <title>Usability Testing — Website SMK Al Falah Bandung</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -12,67 +12,111 @@
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#top" aria-label="Kembali ke atas"><span class="brand-mark">WS</span><span>My Portfolio<span>.</span></span></a>
+    <a class="brand" href="#top" aria-label="Kembali ke atas"><span class="brand-mark">AF</span><span>SMK Al Falah<span>.</span></span></a>
     <nav class="main-nav" aria-label="Navigasi utama">
-      <a href="#top">Home</a><a href="#intro">About</a><a class="active" href="#design">Projects</a><a href="#contact">Contact</a>
+      <a href="#intro">Overview</a><a class="active" href="#analysis">Temuan</a><a href="#prototype">Prototype</a><a href="#report">Laporan</a>
     </nav>
   </header>
   <nav class="section-bar" aria-label="Navigasi studi kasus">
-    <a href="#intro">Overview</a><a href="#research">Research</a><a href="#analysis">Analysis</a><a href="#process">Design process</a><a href="#evaluation">Before / after</a><a href="#prototype">Prototype</a><a href="#conclusion">Conclusion</a>
+    <a href="#intro">Overview</a><a href="#research">Research</a><a href="#analysis">Hasil SEQ</a><a href="#process">Rekomendasi</a><a href="#evaluation">Before / after</a><a href="#prototype">Prototype</a><a href="#report">Laporan</a>
   </nav>
   <main id="top">
-    <a class="back-link" href="https://profiles-three-liard.vercel.app/project/prototype" target="_blank" rel="noreferrer"><span aria-hidden="true">←</span> Semua proyek</a>
+    <a class="back-link" href="#intro"><span aria-hidden="true">←</span> Ringkasan studi</a>
     <section class="hero reveal" aria-labelledby="page-title">
       <div>
-        <span class="eyebrow">CASE STUDY / 01 &nbsp;·&nbsp; PERSONAL PROJECT</span>
-        <h1 id="page-title">Case<br><em>Study.</em></h1>
-        <p class="hero-copy">Menganalisis Masalah Yang Di Alami Dan Mencari SOlusi.</p>
-        <div class="hero-actions"><a class="button primary" href="#prototype">Lihat prototype <span>↗</span></a><a class="button" href="#intro">Jelajahi proses <span>↓</span></a></div>
+        <span class="eyebrow">CASE STUDY / USABILITY TESTING</span>
+        <h1 id="page-title">Website<br><em>SMK Al Falah.</em></h1>
+        <p class="hero-copy">Menguji seberapa mudah pengguna menemukan informasi penting di website sekolah, lalu menentukan prioritas perbaikannya berdasarkan skor SEQ.</p>
+        <div class="hero-actions"><a class="button primary" href="#analysis">Lihat hasil pengujian <span>↓</span></a><a class="button" href="#report">Buka laporan lengkap <span>↗</span></a></div>
       </div>
-      <div class="hero-art media-card has-media" aria-label="Foto sampul studi kasus">
-        <img src="./assets/images/Logo SMK AF 52br.png" alt="Logo SMK AF 52">
-        <span class="media-label">COVER IMAGE</span>
+      <div class="hero-art media-card has-media" aria-label="Logo SMK Al Falah Bandung">
+        <img src="./assets/images/Logo SMK AF 52br.png" alt="Logo SMK Al Falah Bandung">
+        <span class="media-label">SMK AL FALAH BANDUNG</span>
       </div>
     </section>
     <section class="meta-grid" aria-label="Informasi proyek">
-      <div class="meta-item"><span class="meta-label">PROJECT TYPE</span><span class="meta-value">UI/UX Case Study</span></div>
-      <div class="meta-item"><span class="meta-label">DELIVERABLE</span><span class="meta-value">Research, design & prototype</span></div>
-      <div class="meta-item"><span class="meta-label">TOOLS</span><span class="meta-value">Figma / VS Code</span></div>
-      <div class="meta-item"><span class="meta-label">STATUS</span><span class="meta-value">Konsep personal</span></div>
+      <div class="meta-item"><span class="meta-label">METODE</span><span class="meta-value">Task scenario + SEQ</span></div>
+      <div class="meta-item"><span class="meta-label">TASK CASE</span><span class="meta-value">27 skenario tugas</span></div>
+      <div class="meta-item"><span class="meta-label">RATA-RATA SEQ</span><span class="meta-value">6,11 dari 7</span></div>
+      <div class="meta-item"><span class="meta-label">BENCHMARK</span><span class="meta-value">5,5 dari 7 · Lolos</span></div>
     </section>
 
     <section class="content-section" id="intro">
-      <div class="section-heading"><div><span class="kicker">01 / INTRODUCTION</span><h2>Masalah dan <em>solusi.</em></h2></div><p class="section-intro"></p></div>
+      <div class="section-heading"><div><span class="kicker">01 / OVERVIEW</span><h2>Menguji kemudahan <em>menemukan informasi.</em></h2></div><p class="section-intro">Pengujian berfokus pada pengalaman pengguna saat mencari informasi sekolah melalui 27 task case dan penilaian Single Ease Question (SEQ).</p></div>
       <div class="overview">
-        <div><span class="overview-tag">OVERVIEW</span></div>
-        <div><h3>Problem</h3><p>Permasalahan Navigasi ditemukan pada menu profil, Khususnya pada menu Program Kerja dan Direktori PTk.Pada tampilannya yaitu kita tidak tahu ada sub menu baru di dalamnnya karena tidak ada navigasi / tanda yang menunjukkan ada sub menu lain di dalammnya.</p></div>
-        <div><h3>Project goal</h3><p>Saya menambahkan tanda agar pengguna dapat melihat sub menu yang tersedia.</p></div>
+        <div><span class="overview-tag">RESEARCH GOAL</span></div>
+        <div><h3>Yang diuji</h3><p>Pengguna diminta mencari informasi seperti program kerja rutin, daftar pendidik, profil sekolah, fasilitas, kurikulum, dan pendaftaran peserta didik.</p></div>
+        <div><h3>Tujuan</h3><p>Mengukur kemudahan setiap tugas dengan skala SEQ 1–7, membandingkan hasilnya dengan benchmark 5,5, dan menemukan alur yang perlu diperjelas.</p></div>
       </div>
-      <div class="media-heading" id="research"><div><h3>Riset & kondisi awal</h3><p>Dokumentasi awal dan kondisi yang memicu perbaikan navigasi.</p></div></div>
+      <div class="media-heading" id="research"><div><h3>Riset & kondisi awal</h3><p>Tangkapan layar website dan dokumentasi pendukung proses wawancara.</p></div><a class="media-add" href="https://drive.google.com/drive/folders/14IlYeSVegQwBdZDi5Izyh1UIOyJnouZ2" target="_blank" rel="noreferrer">Buka dokumentasi Drive ↗</a></div>
       <div class="media-grid" id="research-media" data-kind="image">
         <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/permasalahan 1.png" alt="Permasalahan navigasi 1"><span class="media-label">Research / 01</span></label>
         <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/permasalahan 2.png" alt="Permasalahan navigasi 2"><span class="media-label">Research / 02</span></label>
         <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/permasalahan 3.png" alt="Permasalahan navigasi 3"><span class="media-label">Research / 03</span></label>
       </div>
-      <div class="solution"><div><span class="kicker">PROPOSED SOLUTION</span><h3>Solusi yang saya rancang</h3></div><p>Saya menambahkan indikator sub-menu dan struktur navigasi yang lebih jelas agar pengguna langsung tahu bahwa ada opsi lain di dalam menu profil. Dengan pendekatan ini, alur pencarian informasi menjadi lebih intuitif, lebih cepat dipahami, dan lebih nyaman saat digunakan di desktop.</p></div>
-      <div class="role-grid"><div><b>My role</b><span>UI/UX Designer, Researcher</span></div><div><b>Timeline</b><span>Contoh: 4 minggu</span></div><div><b>Tools</b><span>Figma, FigJam, VS Code</span></div></div>
+      <div class="solution"><div><span class="kicker">TEST METHOD</span><h3>Task scenario & SEQ</h3></div><p>Peserta menyelesaikan skenario tugas pada website, kemudian memberi nilai kemudahan untuk tiap tugas menggunakan skala 1–7. Nilai rata-rata per tugas digunakan untuk mengidentifikasi alur yang sudah jelas dan yang masih perlu perhatian.</p></div>
+      <div class="role-grid"><div><b>Project</b><span>Usability testing website sekolah</span></div><div><b>Evaluation</b><span>27 task case · skala SEQ 1–7</span></div><div><b>Success benchmark</b><span>Rata-rata minimal 5,5 dari 7</span></div></div>
     </section>
 
     <section class="content-section" id="design">
-      <div class="section-heading"><div><span class="kicker">02 / DESIGN PROCESS</span><h2>Dari ide ke <em>desain.</em></h2></div><p class="section-intro"></p></div>
-      <div class="media-heading" id="analysis"><div><h3>Analisis & ideasi</h3><p>Foto sticky notes, user flow, atau hasil brainstorming.</p></div></div>
-      <div class="media-grid" id="analysis-media" data-kind="image">
-        <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/WhatsApp Image 2026-11-13 at 18.38.16.jpeg" alt="Analisis dokumentasi 1"><span class="media-label">Ideation / 01</span></label>
-        <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/WhatsApp Image 2026-11-13 at 18.38.16 (1).jpeg" alt="Analisis dokumentasi 2"><span class="media-label">Ideation / 02</span></label>
+      <div class="section-heading"><div><span class="kicker">02 / TEST RESULTS</span><h2>Mayoritas tugas <em>mudah diselesaikan.</em></h2></div><p class="section-intro">Rata-rata keseluruhan melampaui benchmark. Dua tugas mendapat skor di bawah 5,5 dan menjadi fokus tindak lanjut.</p></div>
+      <div class="score-summary" id="analysis" aria-label="Ringkasan hasil usability testing">
+        <article class="score-card score-overall"><span class="meta-label">RATA-RATA KESELURUHAN</span><strong>6,11<span> / 7</span></strong><p>Di atas benchmark 5,5</p></article>
+        <article class="score-card"><span class="meta-label">TASK CASE</span><strong>27</strong><p>Skenario tugas yang diuji</p></article>
+        <article class="score-card score-attention"><span class="meta-label">PERLU PERBAIKAN</span><strong>2</strong><p>TC-06 dan TC-13</p></article>
       </div>
-      <div class="media-heading" id="process"><div><h3>Proses perbaikan</h3><p></p></div></div>
+      <div class="media-heading"><div><h3>Skor per task case</h3><p>Hasil dan status sesuai laporan usability testing.</p></div></div>
+      <div class="table-wrap">
+        <table class="results-table">
+          <thead><tr><th scope="col">No.</th><th scope="col">Task case / skenario tugas</th><th scope="col">SEQ</th><th scope="col">Status</th></tr></thead>
+          <tbody>
+            <tr><td>01</td><td>Buka halaman utama website sekolah</td><td>7</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>02</td><td>Cari bagian Profil Sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>03</td><td>Cari sejarah singkat sekolah</td><td>7</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>04</td><td>Cari visi dan misi sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>05</td><td>Cari informasi tentang program kerja sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr class="needs-attention"><td>06</td><td>Cari program kerja rutin sekolah</td><td>4</td><td><span class="status-review">Perlu perbaikan</span></td></tr>
+            <tr><td>07</td><td>Cari program kerja jangka panjang sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>08</td><td>Cari program kerja jangka pendek sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>09</td><td>Cari struktur organisasi sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>10</td><td>Cari video profil sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>11</td><td>Cari informasi fasilitas sekolah</td><td>7</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>12</td><td>Cari informasi tentang PTK sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr class="needs-attention"><td>13</td><td>Cari daftar pendidik/guru sekolah</td><td>5</td><td><span class="status-review">Perlu perbaikan</span></td></tr>
+            <tr><td>14</td><td>Cari daftar tenaga kependidikan</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>15</td><td>Cari informasi yang berkaitan dengan kurikulum</td><td>7</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>16</td><td>Cari program keahlian yang tersedia di sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>17</td><td>Cari jadwal pelajaran sekolah</td><td>7</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>18</td><td>Cari informasi yang berkaitan dengan siswa</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>19</td><td>Cari informasi ekstrakurikuler sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>20</td><td>Cari dokumentasi kegiatan sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>21</td><td>Cari informasi hubungan sekolah dengan dunia industri</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>22</td><td>Cari informasi mitra industri sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>23</td><td>Cari informasi BKK sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>24</td><td>Cari informasi penelusuran alumni</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>25</td><td>Cari informasi tentang kelulusan</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>26</td><td>Cari informasi untuk menghubungi sekolah</td><td>6</td><td><span class="status-pass">Lolos</span></td></tr>
+            <tr><td>27</td><td>Cari informasi pendaftaran peserta didik baru</td><td>7</td><td><span class="status-pass">Lolos</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="media-heading"><div><h3>Dokumentasi pengujian</h3><p>Foto dan video wawancara tersedia di folder Drive yang dibagikan.</p></div><a class="media-add" href="https://drive.google.com/drive/folders/14IlYeSVegQwBdZDi5Izyh1UIOyJnouZ2" target="_blank" rel="noreferrer">Lihat dokumentasi ↗</a></div>
+      <div class="media-grid" id="analysis-media" data-kind="image">
+        <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/WhatsApp Image 2026-11-13 at 18.38.16.jpeg" alt="Pemetaan menu program kerja dan prioritas rekomendasi"><span class="media-label">Menu mapping / 01</span></label>
+        <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/WhatsApp Image 2026-11-13 at 18.38.16 (1).jpeg" alt="Catatan analisis menu informasi pendidik dan struktur navigasi"><span class="media-label">Navigation analysis / 02</span></label>
+      </div>
+      <div class="media-heading" id="process"><div><h3>Prioritas perbaikan</h3><p>Dua alur yang mendapat skor di bawah benchmark.</p></div></div>
+      <div class="priority-grid">
+        <article class="priority-card"><span class="kicker">TC-06 · SEQ 4/7</span><h3>Program kerja rutin</h3><p>Skor terendah pada pengujian. Tinjau kembali posisi dan penamaan menu agar informasi program kerja rutin lebih mudah dikenali.</p></article>
+        <article class="priority-card"><span class="kicker">TC-13 · SEQ 5/7</span><h3>Daftar pendidik/guru</h3><p>Masih di bawah benchmark. Perjelas akses menuju informasi pendidik dan penempatannya di dalam struktur navigasi.</p></article>
+      </div>
       <div class="process-list" id="process-media" data-kind="video">
-        <article class="process-card"><label class="media-card has-media"><input type="file" accept="video/*"><video src="./assets/videos/perbaikan.mp4" controls playsinline preload="metadata" autoplay loop muted></video><span class="media-label">PROCESS VIDEO / 01</span></label><div class="process-copy"><span class="kicker">PROCESS / 01</span><h3>Perbaikan navigasi desktop</h3><p>Saya memperbaiki tata letak menu profil dengan menambahkan indikator yang menunjukan adanya submenu. Tujuannya agar pengguna langsung memahami bahwa ada pilihan lain yang dapat dibuka tanpa bingung saat melihat struktur navigasi.</p></div></article>
+        <article class="process-card"><label class="media-card has-media"><input type="file" accept="video/*"><video src="./assets/videos/perbaikan.mp4" controls playsinline preload="metadata" autoplay loop muted></video><span class="media-label">DESIGN PROCESS / 01</span></label><div class="process-copy"><span class="kicker">DESIGN RESPONSE</span><h3>Memperjelas navigasi</h3><p>Rekomendasi dari laporan: tinjau posisi dan nama menu untuk program kerja rutin, perjelas akses informasi pendidik, dan pertahankan pola navigasi lain yang telah mendapat skor baik.</p></div></article>
       </div>
     </section>
 
     <section class="content-section" id="evaluation">
-      <div class="section-heading"><div><span class="kicker">03 / EVALUATION</span><h2>Sebelum & <em>sesudah.</em></h2></div><p class="section-intro"></p></div>
+      <div class="section-heading"><div><span class="kicker">03 / DESIGN RESPONSE</span><h2>Dari temuan ke <em>perbaikan.</em></h2></div><p class="section-intro">Tangkapan layar berikut menunjukkan kondisi navigasi yang ditinjau dan eksplorasi perbaikannya.</p></div>
       <div class="compare-label"><span>Before / kondisi awal</span><span>After / solusi</span></div>
       <div class="media-grid two" id="comparison-media" data-kind="image">
         <label class="media-card has-media"><input type="file" accept="image/*"><img src="./assets/images/perbaikan1.png" alt="Before kondisi awal"><span class="media-label">BEFORE</span></label>
@@ -81,15 +125,20 @@
     </section>
 
     <section class="content-section" id="prototype">
-      <div class="section-heading"><div><span class="kicker">04 / PROTOTYPE</span><h2>Coba <em>prototype.</em></h2></div><p class="section-intro">Arahkan pengunjung ke prototype interaktif atau produk yang sudah dipublikasikan.</p></div>
+      <div class="section-heading"><div><span class="kicker">04 / PROTOTYPE</span><h2>Eksplorasi <em>prototype.</em></h2></div><p class="section-intro">Prototype interaktif untuk melihat eksplorasi perbaikan navigasi website sekolah.</p></div>
       <div class="prototype-links"><a class="button primary" href="https://www.figma.com/design/dDoomEJzFxtQWzJZbb4pw6/Untitled?node-id=0-1&p=f&t=IiSzAFp5zzcFovRE-0" target="_blank" rel="noreferrer">Prototype desktop <span>↗</span></a></div>
     </section>
 
-    <section class="content-section" id="conclusion">
-      <div class="section-heading"><div><span class="kicker">05 / CONCLUSION</span><h2>Kesimpulan <em>proyek.</em></h2></div><p class="section-intro"></p></div>
-      <div class="conclusion-grid"><article class="conclusion-card"><h3>Hasil perbaikan</h3><p>Setelah dilakukan perbaikan, menu profil pada versi desktop menampilkan indikator yang jelas bahwa terdapat submenu di dalamnya. Perubahan ini membuat struktur navigasi lebih rapi, mudah dibaca, dan tidak lagi membingungkan pengguna saat mencari informasi penting.</p></article><article class="conclusion-card"><h3>Dampak bagi pengguna</h3><p>Pengguna menjadi lebih cepat memahami alur navigasi, lebih mudah menemukan informasi, dan tidak lagi merasa kebingungan saat masuk ke menu Program Kerja maupun Direktori. Perbaikan ini juga meningkatkan kenyamanan dan efisiensi saat menggunakan sistem di desktop.</p></article></div>
+    <section class="content-section" id="report">
+      <div class="section-heading"><div><span class="kicker">05 / SOURCE REPORT</span><h2>Laporan <em>pengujian.</em></h2></div><p class="section-intro">Lihat dokumen sumber berisi informasi pengujian, skor 27 task case, analisis temuan, dan rekomendasi perbaikan.</p></div>
+      <div class="report-card"><div><span class="overview-tag">USABILITY TESTING · SMK AL FALAH BANDUNG</span><h3>Laporan Hasil Usability Testing</h3><p>Rata-rata SEQ 6,11 dari 7 · benchmark 5,5 · 27 task case</p></div><div class="report-actions"><a class="button primary" href="./assets/reports/laporan-usability-testing-smk-al-falah.pdf" target="_blank" rel="noreferrer">Buka laporan <span>↗</span></a><a class="button" href="./assets/reports/laporan-usability-testing-smk-al-falah.pdf" download>Unduh PDF <span>↓</span></a></div></div>
     </section>
-    <footer id="contact"><span>PORTFOLIO CASE STUDY · 2026</span><a href="#top">Kembali ke atas ↑</a></footer>
+
+    <section class="content-section" id="conclusion">
+      <div class="section-heading"><div><span class="kicker">06 / CONCLUSION</span><h2>Hasil utama <em>pengujian.</em></h2></div><p class="section-intro">Sebagian besar informasi dapat ditemukan dengan mudah, sementara dua alur menjadi prioritas iterasi berikutnya.</p></div>
+      <div class="conclusion-grid"><article class="conclusion-card"><h3>Kesimpulan</h3><p>Rata-rata 27 task case adalah 6,11 dari 7, lebih tinggi dari benchmark 5,5. Secara keseluruhan website lolos pengujian usability.</p></article><article class="conclusion-card"><h3>Fokus iterasi</h3><p>Perbaikan diprioritaskan pada TC-06 (program kerja rutin) dan TC-13 (daftar pendidik/guru), sambil mempertahankan pola navigasi yang sudah mendapat skor baik.</p></article></div>
+    </section>
+    <footer id="contact"><span>USABILITY TESTING · WEBSITE SMK AL FALAH BANDUNG</span><a href="#top">Kembali ke atas ↑</a></footer>
   </main>
   <script src="./js/app.js"></script>
 </body>
